@@ -6,7 +6,7 @@ export default function About() {
       <h2 className="text-2xl font-bold mb-4">About Me</h2>
       <div className="card p-6 space-y-4 text-neutral-300 leading-relaxed">
         <p>
-          I’m <strong>Sai Varun Tallapally</strong>, a Senior Full-Stack Developer with 5+ years of
+          I’m <strong>Sai Varun Tallapally</strong>, a Senior Full-Stack Developer with 4+ years of
           experience building cloud-native, enterprise applications. I specialize in
           <strong> Java • Spring Boot • Microservices • REST/gRPC</strong> and deploy to modern
           cloud platforms using <strong>Docker, Kubernetes, and Terraform</strong>.
