@@ -8,6 +8,7 @@ export default function Navbar() {
         <div className="hidden sm:flex gap-6 text-sm">
           <a className="hover:opacity-80" href="#about">About</a>
           <a className="hover:opacity-80" href="#skills">Skills</a>
+          <a className="hover:opacity-80" href="#projects">Projects</a>
           <a className="hover:opacity-80" href="#experience">Experience</a>
           <a className="hover:opacity-80" href="#education">Education</a>
           <a className="hover:opacity-80" href="#certs">Certifications</a>

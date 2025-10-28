@@ -18,6 +18,7 @@ export default function Hero() {
             <a href="#contact" className="px-4 py-2 rounded-xl bg-white text-neutral-900 font-medium hover:opacity-90">Contact Me</a>
             <a href={profile.linkedin} target="_blank" className="px-4 py-2 rounded-xl border border-neutral-700 hover:bg-neutral-800">LinkedIn</a>
             <a href="mailto:varuntallapally123@gmail.com" className="px-4 py-2 rounded-xl border border-neutral-700 hover:bg-neutral-800">Email</a>
+            <a href="https://github.com/varun426" target="_blank" rel="noopener noreferrer" className="px-4 py-2 rounded-xl border border-neutral-700 hover:bg-neutral-800">GitHub</a>
           </div>
         </div>
         <div className="md:col-span-2">
