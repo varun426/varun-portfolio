@@ -6,7 +6,7 @@ export const profile = {
   email: "varuntallapally123@gmail.com",
   linkedin: "https://www.linkedin.com/in/sai-varun-tallapally/",
   summary: [
-    "Senior Full Stack Software Developer with 4+ years building enterprise-grade Java & Spring Boot apps.",
+    "Senior Full Stack Software Developer experienced in building enterprise-grade Java & Spring Boot apps.",
     "Specialized in cloud-native microservices on GCP (GKE, Cloud SQL, Pub/Sub) with Terraform and Kubernetes.",
     "Built end-to-end observability (Prometheus, Grafana, ELK), CI/CD (Jenkins, GitHub Actions, Argo CD), and secure auth (Spring Security, OAuth 2.0, JWT)."
   ]
