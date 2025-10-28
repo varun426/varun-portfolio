@@ -6,7 +6,7 @@ export const profile = {
   email: "varuntallapally123@gmail.com",
   linkedin: "https://www.linkedin.com/in/sai-varun-tallapally/",
   summary: [
-    "Senior Full Stack Software Developer with 5+ years building enterprise-grade Java & Spring Boot apps.",
+    "Senior Full Stack Software Developer with 4+ years building enterprise-grade Java & Spring Boot apps.",
     "Specialized in cloud-native microservices on GCP (GKE, Cloud SQL, Pub/Sub) with Terraform and Kubernetes.",
     "Built end-to-end observability (Prometheus, Grafana, ELK), CI/CD (Jenkins, GitHub Actions, Argo CD), and secure auth (Spring Security, OAuth 2.0, JWT)."
   ]
@@ -28,7 +28,7 @@ export const experience = [
     company: "Afflux Systems LLC",
     location: "Gilbert, AZ",
     role: "Senior Full Stack Developer",
-    period: "Feb 2024 – Sep 2025",
+    period: "Aug 2024 – Jul 2025",
     bullets: [
       "Architected a Unified Decisioning API with Java 11, Spring Boot, gRPC; enabled high-throughput analytics for credit-utilization and user eligibility.",
       "Designed modular microservices with Prometheus + Grafana observability; improved real-time visibility for latency/throughput.",
