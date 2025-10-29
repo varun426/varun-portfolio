@@ -1,12 +1,12 @@
 export const profile = {
   name: "Sai Varun Tallapally",
-  role: "Senior Full Stack Developer",
+  role: "Full Stack Developer",
   location: "Poughkeepsie, NY, USA",
   phone: "+1 (845)-224-5514",
   email: "varuntallapally123@gmail.com",
-  linkedin: "https://www.linkedin.com/in/sai-varun-tallapally/",
+  linkedin: "https://www.linkedin.com/in/sai-varun-tallapally-8787b5387/",
   summary: [
-    "Senior Full Stack Software Developer experienced in building enterprise-grade Java & Spring Boot apps.",
+    "Full Stack Software Developer experienced in building enterprise-grade Java & Spring Boot apps.",
     "Specialized in cloud-native microservices on GCP (GKE, Cloud SQL, Pub/Sub) with Terraform and Kubernetes.",
     "Built end-to-end observability (Prometheus, Grafana, ELK), CI/CD (Jenkins, GitHub Actions, Argo CD), and secure auth (Spring Security, OAuth 2.0, JWT)."
   ]
@@ -27,7 +27,7 @@ export const experience = [
   {
     company: "Afflux Systems LLC",
     location: "Gilbert, AZ",
-    role: "Senior Full Stack Developer",
+    role: "Full Stack Developer",
     period: "Aug 2024 – Jul 2025",
     bullets: [
       "Architected a Unified Decisioning API with Java 11, Spring Boot, gRPC; enabled high-throughput analytics for credit-utilization and user eligibility.",
@@ -42,8 +42,8 @@ export const experience = [
   {
     company: "Persistent Systems Ltd",
     location: "Hyderabad, India",
-    role: "Software Development Engineer",
-    period: "Jul 2021 – Dec 2023",
+    role: "Software Engineer",
+    period: "Jul 2022 – Dec 2023",
     bullets: [
       "Built Toll-Free Post-Call Record Management microservices in Java 8, Spring Boot; raised back-office efficiency by 40%.",
       "Developed REST APIs + Angular UIs for PCR management, billing reconciliation, CRM integration.",
@@ -55,10 +55,10 @@ export const experience = [
     stack: ["Java 8","Spring Boot","Spring MVC","Angular","MySQL","Oracle","Docker","Kubernetes","GCP","AWS","Prometheus","Grafana","Jenkins","JUnit","Selenium"]
   },
   {
-    company: "Technovert Solutions",
+    company: "Persistent Systems Ltd",
     location: "Hyderabad, India",
-    role: "Full Stack Development Intern",
-    period: "Jul 2020 – Jun 2021",
+    role: "Software Engineer Intern",
+    period: "Jul 2022 – Jul 2022",
     bullets: [
       "Developed full-stack apps with Java, Spring Boot, JavaScript; boosted backend performance by 30%.",
       "Built REST APIs for Angular front-ends and implemented reusable, responsive UI components.",

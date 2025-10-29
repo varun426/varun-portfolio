@@ -113,10 +113,11 @@ const projects = [
 ];
 
 const Badge = ({ children }) => (
-  <span className="px-2 py-1 text-xs rounded bg-neutral-800 border border-neutral-700">
+  <span className="px-2.5 py-1 text-xs rounded-md bg-neutral-200 text-neutral-900 dark:bg-neutral-700 dark:text-neutral-100">
     {children}
   </span>
 );
+
 
 export default function Projects() {
   return (
@@ -126,7 +127,7 @@ export default function Projects() {
         {projects.map((p) => (
           <article key={p.title} className="card overflow-hidden">
             {/* Image */}
-            <div className="aspect-video bg-neutral-900">
+            <div className="aspect-video bg-neutral-100 dark:bg-neutral-900">
               <img
                 src={p.image}
                 alt={`${p.title} screenshot`}
@@ -165,14 +166,12 @@ export default function Projects() {
                 </div>
               </div>
 
-              <p className="mt-3 text-neutral-300">{p.description}</p>
+              <p className="mt-3 text-neutral-800 dark:text-neutral-300">{p.description}</p>
 
-              {/* Features */}
-              <ul className="mt-4 list-disc ml-5 space-y-1 text-neutral-300">
-                {p.features.map((f) => (
-                  <li key={f}>{f}</li>
-                ))}
+              <ul className="mt-4 list-disc ml-5 space-y-1 text-neutral-800 dark:text-neutral-300">
+              {p.features.map((f) => (<li key={f}>{f}</li>))}
               </ul>
+
 
               {/* Tech stack */}
               <div className="mt-4 flex flex-wrap gap-2">

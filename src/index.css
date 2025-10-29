@@ -2,14 +2,120 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  color-scheme: dark;
+/* ---- Light/Dark theme visibility improvements ---- */
+
+/* Light Mode — make surfaces brighter and text darker */
+:root:not(.dark) body {
+  background-color: #f9fafb; /* near white */
+  color: #1f2937; /* gray-800 for text */
 }
 
-.section {
-  @apply max-w-6xl mx-auto px-6;
-}
-
+/* Cards, badges, and chips (like in Skills/Projects/Experience) */
+/* Card surface: high contrast in both themes */
 .card {
-  @apply rounded-2xl border border-neutral-800 bg-neutral-900/60 shadow-lg hover:shadow-xl transition-shadow;
+  @apply rounded-2xl border bg-white text-neutral-900 border-neutral-200 shadow-lg backdrop-blur-sm;
+}
+.dark .card {
+  @apply bg-neutral-900 text-neutral-100 border-neutral-800;
+}
+
+
+/* Skill badges */
+.skill-badge {
+  @apply px-3 py-1 rounded-md text-sm font-medium inline-flex items-center gap-1 transition;
+}
+:root:not(.dark) .skill-badge {
+  background-color: #e5e7eb; /* light gray chip */
+  color: #111827;
+}
+.dark .skill-badge {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+/* Section headings */
+h2, h3, h4 {
+  color: inherit;
+  font-weight: 700;
+}
+:root:not(.dark) h2, :root:not(.dark) h3 {
+  color: #111827;
+}
+.dark h2, .dark h3 {
+  color: #f3f4f6;
+}
+
+/* Project titles and experience titles */
+.project-title, .exp-title {
+  font-weight: 600;
+  color: #111827;
+}
+.dark .project-title, .dark .exp-title {
+  color: #f9fafb;
+}
+
+/* Paragraph and description text */
+p, li, span {
+  color: inherit;
+}
+:root:not(.dark) p, :root:not(.dark) li {
+  color: #1f2937;
+}
+.dark p, .dark li {
+  color: #d1d5db;
+}
+
+@layer base {
+  body { @apply bg-neutral-50 text-neutral-900 antialiased; }
+  .dark body { @apply bg-neutral-950 text-neutral-100; }
+}
+
+/* Light & dark surfaces + readable default text */
+@layer base {
+  html { color-scheme: light; }
+  body { @apply bg-neutral-50 text-neutral-900 antialiased; }
+  .dark html { color-scheme: dark; }
+  .dark body { @apply bg-neutral-950 text-neutral-100; }
+
+  /* Smoothen theme switch (optional) */
+  * { transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+}
+
+/* Common layout helpers */
+.section { @apply max-w-6xl mx-auto px-6; }
+.card { @apply rounded-2xl border border-neutral-200 bg-white/80 shadow-lg backdrop-blur-sm; }
+.dark .card { @apply border-neutral-800 bg-neutral-900/60; }
+
+/* Theme-aware utilities to use anywhere (optional) */
+@layer utilities {
+  .text-muted { @apply text-neutral-700 dark:text-neutral-300; }
+  .text-subtle { @apply text-neutral-600 dark:text-neutral-400; }
+  .border-card { @apply border-neutral-200 dark:border-neutral-800; }
+  .bg-card { @apply bg-white/80 dark:bg-neutral-900/60; }
+}
+
+/* ---- Light-mode readability overrides ---- */
+/* If any old classes still use light grays, force them darker in LIGHT mode */
+:root:not(.dark) .text-neutral-300,
+:root:not(.dark) .text-neutral-400,
+:root:not(.dark) .text-gray-300,
+:root:not(.dark) .text-gray-400 {
+  color: rgb(64 64 64) !important;   /* ~neutral-700 */
+}
+
+/* Make body text clearly dark in LIGHT mode */
+:root:not(.dark) body {
+  color: rgb(23 23 23); /* neutral-900 */
+}
+
+/* Card titles & headings stay readable in both themes */
+:root:not(.dark) h1,
+:root:not(.dark) h2,
+:root:not(.dark) h3,
+:root:not(.dark) h4,
+:root:not(.dark) strong {
+  color: rgb(23 23 23); /* neutral-900 */
+}
+.dark h1,.dark h2,.dark h3,.dark h4,.dark strong {
+  color: rgb(245 245 245); /* neutral-100 */
 }

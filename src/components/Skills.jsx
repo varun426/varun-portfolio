@@ -53,9 +53,9 @@ import {
 } from "react-icons/si";
 
 const Badge = ({ icon, label }) => (
-  <div className="flex items-center gap-2 px-3 py-2 rounded-xl bg-neutral-800/60 border border-neutral-700 hover:bg-neutral-700/70 transition">
+  <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-neutral-200 text-neutral-900 dark:bg-neutral-700 dark:text-neutral-100 transition">
     <div className="text-xl">{icon}</div>
-    <span className="text-sm">{label}</span>
+    <span className="text-sm font-medium">{label}</span>
   </div>
 );
 
@@ -165,7 +165,7 @@ export default function Skills() {
       <div className="grid md:grid-cols-2 gap-5">
         {groups.map((g) => (
           <div key={g.title} className="card p-6">
-            <h3 className="font-semibold mb-4">{g.title}</h3>
+            <h3 className="font-semibold text-neutral-900 dark:text-neutral-100 mb-4">{g.title}</h3>
             <div className="flex flex-wrap gap-3">
               {g.items.map((it) => (
                 <Badge key={it.label} label={it.label} icon={it.icon} />
