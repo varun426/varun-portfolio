@@ -28,7 +28,7 @@ export const experience = [
     company: "Afflux Systems LLC",
     location: "Gilbert, AZ",
     role: "Full Stack Developer",
-    period: "Aug 2024 – Jul 2025",
+    period: "Aug 2024 – present",
     bullets: [
       "Architected a Unified Decisioning API with Java 11, Spring Boot, gRPC; enabled high-throughput analytics for credit-utilization and user eligibility.",
       "Designed modular microservices with Prometheus + Grafana observability; improved real-time visibility for latency/throughput.",
@@ -43,7 +43,7 @@ export const experience = [
     company: "Persistent Systems Ltd",
     location: "Hyderabad, India",
     role: "Software Engineer",
-    period: "Jul 2022 – Dec 2023",
+    period: "Jul 2021 – Dec 2023",
     bullets: [
       "Built Toll-Free Post-Call Record Management microservices in Java 8, Spring Boot; raised back-office efficiency by 40%.",
       "Developed REST APIs + Angular UIs for PCR management, billing reconciliation, CRM integration.",
@@ -55,10 +55,10 @@ export const experience = [
     stack: ["Java 8","Spring Boot","Spring MVC","Angular","MySQL","Oracle","Docker","Kubernetes","GCP","AWS","Prometheus","Grafana","Jenkins","JUnit","Selenium"]
   },
   {
-    company: "Persistent Systems Ltd",
+    company: "Technovert Solutions Ltd",
     location: "Hyderabad, India",
     role: "Software Engineer Intern",
-    period: "Jul 2022 – Jul 2022",
+    period: "Jul 2020 – Jul 2021",
     bullets: [
       "Developed full-stack apps with Java, Spring Boot, JavaScript; boosted backend performance by 30%.",
       "Built REST APIs for Angular front-ends and implemented reusable, responsive UI components.",
