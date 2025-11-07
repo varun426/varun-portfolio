@@ -4,7 +4,7 @@ export const profile = {
   location: "Poughkeepsie, NY, USA",
   phone: "+1 (845)-224-5514",
   email: "varuntallapally123@gmail.com",
-  linkedin: "https://www.linkedin.com/in/sai-varun-tallapally-8787b5387/",
+  linkedin: "https://www.linkedin.com/in/sai-varun-tallapally/",
   summary: [
     "Full Stack Software Developer experienced in building enterprise-grade Java & Spring Boot apps.",
     "Specialized in cloud-native microservices on GCP (GKE, Cloud SQL, Pub/Sub) with Terraform and Kubernetes.",
